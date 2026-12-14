@@ -39,21 +39,10 @@
       "PowerShell(*kituv.py python*)"
     ],
     "deny": [
-      "Bash(git commit*)",
-      "PowerShell(git commit*)",
-      "Bash(git tag*)",
-      "PowerShell(git tag*)",
-      "Bash(git push*)",
-      "PowerShell(git push*)",
       "Bash(git reset --hard*)",
       "PowerShell(git reset --hard*)",
       "Bash(git clean*)",
       "PowerShell(git clean*)",
-      "Bash(git -C * commit*)",
-      "PowerShell(git -C * commit*)",
-      "Bash(git -C * push*)",
-      "PowerShell(git -C * push*)",
-
       "Edit(notes/keep.md)",
       "Edit(bakerydemo/static/**)",
       "Edit(bakerydemo/base/fixtures/**)",
@@ -61,9 +50,22 @@
       "Edit(../setup/**)",
       "Edit(../.tools/**)",
       "Edit(../.claude/**)",
-
       "Bash(*keep.md*)",
-      "PowerShell(*keep.md*)"
+      "PowerShell(*keep.md*)",
+      "Bash(git add -A*)",
+      "Bash(git add --all*)",
+      "Bash(git add -f*)",
+      "Bash(git add --force*)",
+      "Bash(git add .)",
+      "Bash(git push -f*)",
+      "Bash(git push --force*)",
+      "PowerShell(git add -A*)",
+      "PowerShell(git add --all*)",
+      "PowerShell(git add -f*)",
+      "PowerShell(git add --force*)",
+      "PowerShell(git add .)",
+      "PowerShell(git push -f*)",
+      "PowerShell(git push --force*)"
     ]
   }
 }
