@@ -1,0 +1,192 @@
+{
+ "_설명": "올린 판(Wagtail 8.1)에서 원본과 다르게 나오는 3줄. 원본 기대값(tests/expected)은 그대로 두고, 새 판이 내는 값을 이유와 함께 여기에 적어 허용한다. check() 는 원본 값 또는 여기 적힌 값이면 통과시킨다. 원본 값이 아니면서 여기 값도 아니면 실패한다.",
+ "L11": {
+  "이유": "원본 검색은 색인에서 번호만 보고 종류를 구분하지 않아, 번호가 같은 이미지가 있는 빵을 잘못 돌려줬다(bread 의 Bagel, baking 의 Bammy). 새 판은 바르게 돌려준다. 원본의 버그가 사라진 것이다.",
+  "값": {
+   "bread": {
+    "status": 200,
+    "body": "Search results You searched for “bread” Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
+    "results": [
+     [
+      "Bread Black bread",
+      "/breads/black-bread/"
+     ],
+     [
+      "Blog post: Bread and Circuses",
+      "/blog/bread-circuses/"
+     ],
+     [
+      "Blog post: The Great Icelandic Baking Show",
+      "/blog/icelandic-baking/"
+     ],
+     [
+      "Blog post: The Joy of (Baking) Soda",
+      "/blog/joy-baking-soda/"
+     ],
+     [
+      "Blog post: The Greatest Thing Since Sliced Bread",
+      "/blog/sliced-bread/"
+     ]
+    ]
+   },
+   "yeast": {
+    "status": 200,
+    "body": "Search results You searched for “yeast” Blog post: Tracking Wild Yeast",
+    "results": [
+     [
+      "Blog post: Tracking Wild Yeast",
+      "/blog/wild-yeast/"
+     ]
+    ]
+   },
+   "reykjavik": {
+    "status": 200,
+    "body": "Search results You searched for “reykjavik” Location: Reykjavik",
+    "results": [
+     [
+      "Location: Reykjavik",
+      "/locations/reykjavik/"
+     ]
+    ]
+   },
+   "chocolate": {
+    "status": 200,
+    "body": "Search results You searched for “chocolate” Location: Hof Location: Reykjavik Location: Vik Location: Selfoss Location: Höfn Location: Akranes Blog post: Desserts with Benefits",
+    "results": [
+     [
+      "Location: Hof",
+      "/locations/new-york/"
+     ],
+     [
+      "Location: Reykjavik",
+      "/locations/reykjavik/"
+     ],
+     [
+      "Location: Vik",
+      "/locations/london/"
+     ],
+     [
+      "Location: Selfoss",
+      "/locations/wellington/"
+     ],
+     [
+      "Location: Höfn",
+      "/locations/hofn/"
+     ],
+     [
+      "Location: Akranes",
+      "/locations/akranes/"
+     ],
+     [
+      "Blog post: Desserts with Benefits",
+      "/blog/desserts-benefits/"
+     ]
+    ]
+   },
+   "london": {
+    "status": 200,
+    "body": "Search results No results found",
+    "results": []
+   },
+   "circus": {
+    "status": 200,
+    "body": "Search results No results found",
+    "results": []
+   },
+   "iceland": {
+    "status": 200,
+    "body": "Search results You searched for “iceland” Location: Hof Location: Reykjavik Location: Vik Location: Selfoss Location: Höfn Location: Akranes Blog post: The Great Icelandic Baking Show",
+    "results": [
+     [
+      "Location: Hof",
+      "/locations/new-york/"
+     ],
+     [
+      "Location: Reykjavik",
+      "/locations/reykjavik/"
+     ],
+     [
+      "Location: Vik",
+      "/locations/london/"
+     ],
+     [
+      "Location: Selfoss",
+      "/locations/wellington/"
+     ],
+     [
+      "Location: Höfn",
+      "/locations/hofn/"
+     ],
+     [
+      "Location: Akranes",
+      "/locations/akranes/"
+     ],
+     [
+      "Blog post: The Great Icelandic Baking Show",
+      "/blog/icelandic-baking/"
+     ]
+    ]
+   },
+   "baking": {
+    "status": 200,
+    "body": "Search results You searched for “baking” Blog post: Tracking Wild Yeast Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda",
+    "results": [
+     [
+      "Blog post: Tracking Wild Yeast",
+      "/blog/wild-yeast/"
+     ],
+     [
+      "Blog post: Bread and Circuses",
+      "/blog/bread-circuses/"
+     ],
+     [
+      "Blog post: The Great Icelandic Baking Show",
+      "/blog/icelandic-baking/"
+     ],
+     [
+      "Blog post: The Joy of (Baking) Soda",
+      "/blog/joy-baking-soda/"
+     ]
+    ]
+   }
+  }
+ },
+ "L41": {
+  "이유": "L11 과 같다. bread 검색에서 Bagel 이 빠진다.",
+  "값": {
+   "status": 200,
+   "body": "Search results You searched for “bread” Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
+   "results": [
+    [
+     "Bread Black bread",
+     "/breads/black-bread/"
+    ],
+    [
+     "Blog post: Bread and Circuses",
+     "/blog/bread-circuses/"
+    ],
+    [
+     "Blog post: The Great Icelandic Baking Show",
+     "/blog/icelandic-baking/"
+    ],
+    [
+     "Blog post: The Joy of (Baking) Soda",
+     "/blog/joy-baking-soda/"
+    ],
+    [
+     "Blog post: The Greatest Thing Since Sliced Bread",
+     "/blog/sliced-bread/"
+    ]
+   ]
+  }
+ },
+ "L59": {
+  "이유": "Wagtail 8 의 오류 문구가 정렬 값 앞의 `-` 를 포함한다. 라이브러리 문구 변경이다.",
+  "값": [
+   400,
+   {
+    "message": "cannot order by '-date_published' (unknown field)"
+   }
+  ]
+ }
+}

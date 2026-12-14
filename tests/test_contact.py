@@ -91,4 +91,6 @@ class ContactTests(LegacyCase):
         self.send(OK)
         after = FormSubmission.objects.count()
         newest = FormSubmission.objects.order_by("-id").first()
-        self.check("L51", {"before": before, "after": after, "stored": json.loads(newest.form_data)})
+        # 저장된 값: 옛 판은 JSON 문자열, 새 판은 딕셔너리로 돌려준다(값은 같다)
+        stored = newest.form_data if isinstance(newest.form_data, dict) else json.loads(newest.form_data)
+        self.check("L51", {"before": before, "after": after, "stored": stored})

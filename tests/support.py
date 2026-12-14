@@ -20,6 +20,17 @@ from django.conf import settings
 from django.core.management import call_command
 from django.test import TestCase, override_settings
 
+# Wagtail 판마다 모듈 경로가 달라서(3.0 에서 wagtail.core → wagtail, 5.0 에서 Query 이동) 새 경로를 먼저
+# 시도하고 없으면 옛 경로를 쓴다. 원본(2.16)과 올린 판에서 같은 테스트가 돈다. (단언과 기대값은 그대로다)
+try:
+    from wagtail.models import Locale, Page, Site
+except ImportError:  # Wagtail < 3.0
+    from wagtail.core.models import Locale, Page, Site
+try:
+    from wagtail.contrib.search_promotions.models import Query
+except ImportError:  # Wagtail < 5.0
+    from wagtail.search.models import Query
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 EXPECTED_DIR = os.path.join(HERE, "expected")
 
@@ -183,13 +194,14 @@ def media_root():
 
 def load_example_data():
     """원본 서버와 같은 예제 데이터를 넣는다 — load_initial_data 와 같은 순서(그림 복사만 위에서 따로)."""
-    from wagtail.core.models import Page, Site
+    from bakerydemo.base.fixture_compat import loadable_fixture
 
     if Site.objects.filter(hostname="localhost").exists():
         Site.objects.get(hostname="localhost").delete()
     if Page.objects.filter(title="Welcome to your new Wagtail site!").exists():
         Page.objects.get(title="Welcome to your new Wagtail site!").delete()
-    call_command("loaddata", FIXTURE, verbosity=0)
+    with loadable_fixture(FIXTURE) as path:  # 원본 fixture 파일은 그대로, 읽을 때만 새 판 모양으로
+        call_command("loaddata", path, verbosity=0)
     call_command("update_index", verbosity=0)
 
 

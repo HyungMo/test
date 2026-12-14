@@ -7,6 +7,8 @@ from django.core.management import call_command
 
 from wagtail.models import Site, Page
 
+from bakerydemo.base.fixture_compat import loadable_fixture
+
 
 class Command(BaseCommand):
     def _copy_files(self, local_storage, path):
@@ -38,7 +40,8 @@ class Command(BaseCommand):
         if Page.objects.filter(title='Welcome to your new Wagtail site!').exists():
             Page.objects.get(title='Welcome to your new Wagtail site!').delete()
 
-        call_command('loaddata', fixture_file, verbosity=0)
+        with loadable_fixture(fixture_file) as path:
+            call_command('loaddata', path, verbosity=0)
         call_command('update_index', verbosity=0)
 
         print("Awesome. Your data is loaded! The bakery's doors are almost ready to open...")
