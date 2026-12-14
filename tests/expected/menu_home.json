@@ -1,0 +1,421 @@
+{
+ "L7": {
+  "logo": [
+   "The Wagtail Bakery",
+   "/"
+  ],
+  "screens": [
+   {
+    "menu": "Breads",
+    "href": "/breads/",
+    "status": 200,
+    "first_heading": [
+     "Breads"
+    ]
+   },
+   {
+    "menu": "Locations",
+    "href": "/locations/",
+    "status": 200,
+    "first_heading": [
+     "Locations"
+    ]
+   },
+   {
+    "menu": "Blog",
+    "href": "/blog/",
+    "status": 200,
+    "first_heading": [
+     "Blog"
+    ]
+   },
+   {
+    "menu": "Gallery",
+    "href": "/gallery/",
+    "status": 200,
+    "first_heading": [
+     "Gallery"
+    ]
+   },
+   {
+    "menu": "Contact Us",
+    "href": "/contact-us/",
+    "status": 200,
+    "first_heading": [
+     "Contact Us"
+    ]
+   },
+   {
+    "menu": "About",
+    "href": "/about/",
+    "status": 200,
+    "first_heading": [
+     "About"
+    ]
+   }
+  ]
+ },
+ "L17": {
+  "status": 200,
+  "headings": [
+   "Welcome to the Wagtail Bakery!"
+  ],
+  "lead": "Welcome to the Wagtail Bakery! A sample site designed to demonstrate the capabilities of the Wagtail Content M"
+ },
+ "L18": {
+  "order": [
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About"
+  ],
+  "items": [
+   [
+    "Breads",
+    "/breads/",
+    200
+   ],
+   [
+    "Locations",
+    "/locations/",
+    200
+   ],
+   [
+    "Blog",
+    "/blog/",
+    200
+   ],
+   [
+    "Gallery",
+    "/gallery/",
+    200
+   ],
+   [
+    "Contact Us",
+    "/contact-us/",
+    200
+   ],
+   [
+    "About",
+    "/about/",
+    200
+   ]
+  ]
+ },
+ "L19": [
+  {
+   "heading": "Welcome to the Wagtail Bakery!",
+   "links": [
+    [
+     "Learn more about Wagtail",
+     "/about/"
+    ]
+   ]
+  },
+  {
+   "heading": "Our most excellent bread",
+   "links": []
+  },
+  {
+   "heading": "Breads",
+   "links": [
+    [
+     "",
+     "/breads/anadama-bread/"
+    ]
+   ]
+  },
+  {
+   "heading": "Anadama",
+   "links": [
+    [
+     "Anadama",
+     "/breads/anadama-bread/"
+    ],
+    [
+     "",
+     "/breads/anpan/"
+    ]
+   ]
+  },
+  {
+   "heading": "Anpan",
+   "links": [
+    [
+     "Anpan",
+     "/breads/anpan/"
+    ],
+    [
+     "",
+     "/breads/appam-hoppers/"
+    ]
+   ]
+  },
+  {
+   "heading": "Appam",
+   "links": [
+    [
+     "Appam",
+     "/breads/appam-hoppers/"
+    ],
+    [
+     "",
+     "/breads/arepa/"
+    ]
+   ]
+  },
+  {
+   "heading": "Arepa",
+   "links": [
+    [
+     "Arepa",
+     "/breads/arepa/"
+    ],
+    [
+     "staple food",
+     "https://en.wikipedia.org/wiki/Staple_food"
+    ],
+    [
+     "dough",
+     "https://en.wikipedia.org/wiki/Dough"
+    ],
+    [
+     "flour",
+     "https://en.wikipedia.org/wiki/Flour"
+    ],
+    [
+     "water",
+     "https://en.wikipedia.org/wiki/Water"
+    ],
+    [
+     "baking",
+     "https://en.wikipedia.org/wiki/Baking"
+    ],
+    [
+     "agriculture",
+     "https://en.wikipedia.org/wiki/Agriculture#History"
+    ],
+    [
+     "leavened",
+     "https://en.wikipedia.org/wiki/Leaven"
+    ],
+    [
+     "sourdough",
+     "https://en.wikipedia.org/wiki/Sourdough"
+    ]
+   ]
+  },
+  {
+   "heading": "Locations",
+   "links": [
+    [
+     "",
+     "/locations/new-york/"
+    ]
+   ]
+  },
+  {
+   "heading": "Hof",
+   "links": [
+    [
+     "Hof",
+     "/locations/new-york/"
+    ],
+    [
+     "",
+     "/locations/reykjavik/"
+    ]
+   ]
+  },
+  {
+   "heading": "Reykjavik",
+   "links": [
+    [
+     "Reykjavik",
+     "/locations/reykjavik/"
+    ],
+    [
+     "",
+     "/locations/london/"
+    ]
+   ]
+  },
+  {
+   "heading": "Vik",
+   "links": [
+    [
+     "Vik",
+     "/locations/london/"
+    ]
+   ]
+  },
+  {
+   "heading": "Blog",
+   "links": [
+    [
+     "Tracking Wild Yeast",
+     "/blog/wild-yeast/"
+    ]
+   ]
+  },
+  {
+   "heading": "Tracking Wild Yeast",
+   "links": [
+    [
+     "Bread and Circuses",
+     "/blog/bread-circuses/"
+    ]
+   ]
+  },
+  {
+   "heading": "Bread and Circuses",
+   "links": [
+    [
+     "The Great Icelandic Baking Show",
+     "/blog/icelandic-baking/"
+    ]
+   ]
+  },
+  {
+   "heading": "The Great Icelandic Baking Show",
+   "links": [
+    [
+     "The Joy of (Baking) Soda",
+     "/blog/joy-baking-soda/"
+    ]
+   ]
+  },
+  {
+   "heading": "The Joy of (Baking) Soda",
+   "links": [
+    [
+     "The Greatest Thing Since Sliced Bread",
+     "/blog/sliced-bread/"
+    ]
+   ]
+  },
+  {
+   "heading": "The Greatest Thing Since Sliced Bread",
+   "links": [
+    [
+     "Desserts with Benefits",
+     "/blog/desserts-benefits/"
+    ]
+   ]
+  },
+  {
+   "heading": "Desserts with Benefits",
+   "links": [
+    [
+     "",
+     "https://github.com/wagtail/wagtail"
+    ],
+    [
+     "",
+     "https://twitter.com/wagtailcms"
+    ],
+    [
+     "",
+     "https://wagtail.org/"
+    ]
+   ]
+  }
+ ],
+ "L20": [
+  {
+   "label": "Mobile menu",
+   "expanded": "false",
+   "target_exists": true,
+   "menu_in_target": [
+    "Breads",
+    "Locations",
+    "Blog",
+    "Gallery",
+    "Contact Us",
+    "About"
+   ]
+  }
+ ],
+ "L21": {
+  "status": 200,
+  "headings": [
+   "About",
+   "Welcome to the Wagtail Demo Site!"
+  ],
+  "text": "The Wagtail Bakery Toggle navigation Breads Locations Blog Gallery Contact Us About Home About About Welcome to the Wagtail Demo Site! If you've gotten this far, congratulations - you're running an instance of a killer content management system written for and on top of Django, the framework for perfectionists with deadlines. What does Wagtail get you that Django alone does not? Focus on content creators/managers, rather than developers (but developer-friendly!) \"Page-centric\" content modeling Beautiful, modern, intuitive user interface optimized for content people Super-powerful hierarchical content management (\"content trees\") User- and group-based permissions system attached to content hierarchies Flexible image resizing with a ton of image display helpers Innovative \" StreamFields \" as an alternative to traditional \"anything goes\" rich text fields Intuitive choosers for embedded Pages, Images, Documents and other content Native integration with ElasticSearch to help you build powerful search features Template tags to help create image renditions, smart links, and to navigate content trees If you're new to Wagtail, there are two primary paths to learning: The source code that powers this demo site The official tutorial Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\""
+ },
+ "L22": {
+  "status": 200,
+  "count": 11,
+  "figures": [
+   {
+    "caption": [
+     "Breads 1"
+    ],
+    "images": 1
+   },
+   {
+    "caption": [
+     "Breads 2"
+    ],
+    "images": 1
+   },
+   {
+    "caption": [
+     "Breads 3"
+    ],
+    "images": 1
+   },
+   {
+    "caption": [
+     "Breads 4"
+    ],
+    "images": 1
+   },
+   {
+    "caption": [
+     "Breads 5"
+    ],
+    "images": 1
+   },
+   {
+    "caption": [
+     "Breads 6"
+    ],
+    "images": 1
+   },
+   {
+    "caption": [
+     "Yeast"
+    ],
+    "images": 1
+   },
+   {
+    "caption": [
+     "Bedouins"
+    ],
+    "images": 1
+   },
+   {
+    "caption": [
+     "Ølandshvedebrød"
+    ],
+    "images": 1
+   },
+   {
+    "caption": [
+     "Soda Bread"
+    ],
+    "images": 1
+   },
+   {
+    "caption": [
+     "Sandwich Bread"
+    ],
+    "images": 1
+   }
+  ]
+ }
+}

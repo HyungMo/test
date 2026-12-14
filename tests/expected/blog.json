@@ -1,0 +1,153 @@
+{
+ "L8": {
+  "list_order": [
+   "/blog/icelandic-baking/",
+   "/blog/desserts-benefits/",
+   "/blog/bread-circuses/",
+   "/blog/joy-baking-soda/",
+   "/blog/sliced-bread/",
+   "/blog/wild-yeast/"
+  ],
+  "by_tag": {
+   "baking": [
+    "/blog/sliced-bread/"
+   ],
+   "dessert": [
+    "/blog/desserts-benefits/"
+   ],
+   "fermentation": [
+    "/blog/wild-yeast/",
+    "/blog/icelandic-baking/"
+   ],
+   "fire": [
+    "/blog/bread-circuses/"
+   ],
+   "grain": [
+    "/blog/icelandic-baking/",
+    "/blog/joy-baking-soda/"
+   ],
+   "sandwich": [
+    "/blog/sliced-bread/"
+   ],
+   "soda": [
+    "/blog/joy-baking-soda/"
+   ],
+   "yeast": [
+    "/blog/wild-yeast/",
+    "/blog/bread-circuses/",
+    "/blog/joy-baking-soda/"
+   ]
+  }
+ },
+ "L25": {
+  "status": 200,
+  "cards": [
+   [
+    "The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins",
+    "/blog/icelandic-baking/"
+   ],
+   [
+    "Desserts with Benefits A Boston cream pie is a yellow butter cake that is filled with custard or … Feb. 24, 2019 by Olivia Ava",
+    "/blog/desserts-benefits/"
+   ],
+   [
+    "Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava",
+    "/blog/bread-circuses/"
+   ],
+   [
+    "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+    "/blog/joy-baking-soda/"
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+    "/blog/sliced-bread/"
+   ],
+   [
+    "Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson",
+    "/blog/wild-yeast/"
+   ]
+  ]
+ },
+ "L26": {
+  "buttons": [
+   [
+    "baking",
+    "/blog/tags/baking"
+   ],
+   [
+    "dessert",
+    "/blog/tags/dessert"
+   ],
+   [
+    "fermentation",
+    "/blog/tags/fermentation"
+   ],
+   [
+    "fire",
+    "/blog/tags/fire"
+   ],
+   [
+    "grain",
+    "/blog/tags/grain"
+   ],
+   [
+    "sandwich",
+    "/blog/tags/sandwich"
+   ],
+   [
+    "soda",
+    "/blog/tags/soda"
+   ],
+   [
+    "yeast",
+    "/blog/tags/yeast"
+   ]
+  ],
+  "status_when_pressed": [
+   301,
+   301,
+   301,
+   301,
+   301,
+   301,
+   301,
+   301
+  ]
+ },
+ "L27": {
+  "status": 200,
+  "notice": "Viewing all blog posts by yeast",
+  "cards": [
+   [
+    "Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson",
+    "/blog/wild-yeast/"
+   ],
+   [
+    "Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava",
+    "/blog/bread-circuses/"
+   ],
+   [
+    "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+    "/blog/joy-baking-soda/"
+   ]
+  ]
+ },
+ "L28": {
+  "redirect_chain": [
+   [
+    "/blog/",
+    302
+   ]
+  ],
+  "final_status": 200,
+  "notice": "There are no blog posts tagged with \"nope\"",
+  "cards_after": [
+   "/blog/icelandic-baking/",
+   "/blog/desserts-benefits/",
+   "/blog/bread-circuses/",
+   "/blog/joy-baking-soda/",
+   "/blog/sliced-bread/",
+   "/blog/wild-yeast/"
+  ]
+ }
+}

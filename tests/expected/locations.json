@@ -1,0 +1,231 @@
+{
+ "L10": {
+  "/locations/akranes/": {
+   "hours": [
+    "MON : 9 a.m. - 6 p.m.",
+    "TUES : 9 a.m. - 8 p.m.",
+    "WED : 6 a.m. - 6 p.m.",
+    "THUR : 9 a.m. - 10 p.m.",
+    "FRI : 9 a.m. - 6 p.m.",
+    "SAT : 9 a.m. - 1 p.m.",
+    "SUN : Closed"
+   ],
+   "mon_noon": "This location is currently open",
+   "sun_noon": "Sorry, this location is currently closed"
+  },
+  "/locations/new-york/": {
+   "hours": [
+    "MON : 8 a.m. - 6 p.m.",
+    "TUES : 8 a.m. - 8 p.m.",
+    "WED : 8 a.m. - 8 p.m.",
+    "THUR : 8 a.m. - 5 p.m.",
+    "FRI : 8 a.m. - 5 p.m.",
+    "SAT : Closed",
+    "SUN : Closed"
+   ],
+   "mon_noon": "This location is currently open",
+   "sun_noon": "Sorry, this location is currently closed"
+  },
+  "/locations/hofn/": {
+   "hours": [
+    "MON : 9 a.m. - 6 p.m.",
+    "TUES : 9 a.m. - 8 p.m.",
+    "WED : 6 a.m. - 6 p.m.",
+    "THUR : 9 a.m. - 10 p.m.",
+    "FRI : 9 a.m. - 6 p.m.",
+    "SAT : 9 a.m. - 1 p.m.",
+    "SUN : Closed"
+   ],
+   "mon_noon": "This location is currently open",
+   "sun_noon": "Sorry, this location is currently closed"
+  },
+  "/locations/reykjavik/": {
+   "hours": [
+    "MON : 9 a.m. - 6 p.m.",
+    "TUES : 9 a.m. - 8 p.m.",
+    "WED : 6 a.m. - 6 p.m.",
+    "THUR : 9 a.m. - 10 p.m.",
+    "FRI : 9 a.m. - 6 p.m.",
+    "SAT : 9 a.m. - 1 p.m.",
+    "SUN : Closed"
+   ],
+   "mon_noon": "This location is currently open",
+   "sun_noon": "Sorry, this location is currently closed"
+  },
+  "/locations/wellington/": {
+   "hours": [
+    "MON : 8 a.m. - 6 p.m.",
+    "TUES : Closed",
+    "WED : 9 a.m. - 6 p.m.",
+    "THUR : 9 a.m. - 6 p.m.",
+    "FRI : 9 a.m. - 6 p.m.",
+    "SAT : 7 a.m. - 1 p.m.",
+    "SUN : Closed"
+   ],
+   "mon_noon": "This location is currently open",
+   "sun_noon": "Sorry, this location is currently closed"
+  },
+  "/locations/london/": {
+   "hours": [
+    "MON : 6 a.m. - 8 p.m.",
+    "TUES : 5 a.m. - 9 p.m.",
+    "WED : 8 a.m. - 6 p.m.",
+    "THUR : 7 a.m. - 7 p.m.",
+    "FRI : Closed",
+    "SAT : 7 a.m. - 7 p.m.",
+    "SUN : 9 a.m. - noon"
+   ],
+   "mon_noon": "This location is currently open",
+   "sun_noon": "This location is currently open"
+  }
+ },
+ "L36": {
+  "status": 200,
+  "locations": [
+   [
+    "Akranes",
+    "/locations/akranes/"
+   ],
+   [
+    "Hof",
+    "/locations/new-york/"
+   ],
+   [
+    "Höfn",
+    "/locations/hofn/"
+   ],
+   [
+    "Reykjavik",
+    "/locations/reykjavik/"
+   ],
+   [
+    "Selfoss",
+    "/locations/wellington/"
+   ],
+   [
+    "Vik",
+    "/locations/london/"
+   ]
+  ],
+  "addresses": [
+   "Skagabraut 43, 300 Akranes, Iceland",
+   "Hof 2, Lækjarhús, 785 Öræfi, Iceland",
+   "Hafnarbraut, 780 Höfn í Hornafirði, Iceland",
+   "Laugavegur 36, 101 Reykjavík, Iceland",
+   "Eyravegur, 800 Selfoss, Iceland",
+   "Klettsvegi 1, 870 Vík, Iceland"
+  ],
+  "maps": [
+   [
+    "Map",
+    "https://google.com/maps/?q=64.3214253,-22.0674947"
+   ],
+   [
+    "Map",
+    "https://google.com/maps/?q=63.9095213,-16.7093877"
+   ],
+   [
+    "Map",
+    "https://google.com/maps/?q=64.2518583,-15.2037097"
+   ],
+   [
+    "Map",
+    "https://google.com/maps/?q=64.144018, -21.950953"
+   ],
+   [
+    "Map",
+    "https://google.com/maps/?q=63.9375899, -21.0419085"
+   ],
+   [
+    "Map",
+    "https://google.com/maps/?q=63.419061,-19.0064982"
+   ]
+  ]
+ },
+ "L37": {
+  "status": 200,
+  "hours": [
+   "MON : 9 a.m. - 6 p.m.",
+   "TUES : 9 a.m. - 8 p.m.",
+   "WED : 6 a.m. - 6 p.m.",
+   "THUR : 9 a.m. - 10 p.m.",
+   "FRI : 9 a.m. - 6 p.m.",
+   "SAT : 9 a.m. - 1 p.m.",
+   "SUN : Closed"
+  ],
+  "address": [
+   "Skagabraut 43, 300 Akranes, Iceland"
+  ],
+  "map_script": true
+ },
+ "L38": [
+  [
+   "MON 12:00:00",
+   "This location is currently open"
+  ],
+  [
+   "TUE 12:00:00",
+   "Sorry, this location is currently closed"
+  ],
+  [
+   "WED 12:00:00",
+   "This location is currently open"
+  ],
+  [
+   "THU 12:00:00",
+   "Sorry, this location is currently closed"
+  ],
+  [
+   "FRI 12:00:00",
+   "This location is currently open"
+  ],
+  [
+   "SAT 12:00:00",
+   "This location is currently open"
+  ],
+  [
+   "SUN 12:00:00",
+   "Sorry, this location is currently closed"
+  ],
+  [
+   "MON 08:59:59",
+   "Sorry, this location is currently closed"
+  ],
+  [
+   "MON 09:00:00",
+   "This location is currently open"
+  ],
+  [
+   "MON 18:00:00",
+   "This location is currently open"
+  ],
+  [
+   "MON 18:00:01",
+   "Sorry, this location is currently closed"
+  ],
+  [
+   "WED 05:59:59",
+   "Sorry, this location is currently closed"
+  ],
+  [
+   "WED 06:00:00",
+   "This location is currently open"
+  ],
+  [
+   "SAT 12:59:59",
+   "This location is currently open"
+  ],
+  [
+   "SAT 13:00:00",
+   "This location is currently open"
+  ],
+  [
+   "SAT 13:00:01",
+   "Sorry, this location is currently closed"
+  ],
+  [
+   "SUN 03:00:00",
+   "Sorry, this location is currently closed"
+  ]
+ ]
+}

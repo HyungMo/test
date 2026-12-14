@@ -1,0 +1,111 @@
+{
+ "L12": {
+  "opened": 200,
+  "thanks": "Thanks! We've received your message and will get back to you shortly.",
+  "status": 200
+ },
+ "L48": {
+  "status": 200,
+  "labels": [
+   "Subject",
+   "Your Name",
+   "Your Email",
+   "Purpose",
+   "Body"
+  ],
+  "fields": [
+   {
+    "name": "subject",
+    "tag": "input",
+    "type": "text"
+   },
+   {
+    "name": "your_name",
+    "tag": "input",
+    "type": "text"
+   },
+   {
+    "name": "your_email",
+    "tag": "input",
+    "type": "email"
+   },
+   {
+    "name": "purpose",
+    "tag": "select",
+    "type": "select"
+   },
+   {
+    "name": "body",
+    "tag": "textarea",
+    "type": "textarea"
+   },
+   {
+    "name": null,
+    "tag": "input",
+    "type": "submit"
+   }
+  ],
+  "purpose_options": [
+   "Comment",
+   "Question",
+   "Feedback"
+  ]
+ },
+ "L49": {
+  "all_blank": {
+   "status": 200,
+   "required_notices": 1,
+   "invalid_email_notice": 0,
+   "thanks": null
+  },
+  "subject_blank": {
+   "status": 200,
+   "required_notices": 1,
+   "invalid_email_notice": 0,
+   "thanks": null
+  },
+  "name_blank": {
+   "status": 200,
+   "required_notices": 0,
+   "invalid_email_notice": 0,
+   "thanks": null
+  },
+  "email_blank": {
+   "status": 200,
+   "required_notices": 0,
+   "invalid_email_notice": 0,
+   "thanks": null
+  },
+  "body_blank": {
+   "status": 200,
+   "required_notices": 0,
+   "invalid_email_notice": 0,
+   "thanks": null
+  },
+  "email_invalid": {
+   "status": 200,
+   "required_notices": 0,
+   "invalid_email_notice": 0,
+   "thanks": null
+  }
+ },
+ "L50": {
+  "status": 200,
+  "redirect_to": null,
+  "thanks": "Thanks! We've received your message and will get back to you shortly.",
+  "headings": [
+   "Contact Us"
+  ]
+ },
+ "L51": {
+  "before": 1,
+  "after": 2,
+  "stored": {
+   "subject": "Hello",
+   "your_name": "Tester",
+   "your_email": "tester@example.com",
+   "purpose": "Question",
+   "body": "Where is the nearest bakery?"
+  }
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "L11": {
+  "bread": {
+   "status": 200,
+   "body": "Search results You searched for “bread” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
+   "results": [
+    [
+     "Bread Bagel",
+     "/breads/bagel/"
+    ],
+    [
+     "Bread Black bread",
+     "/breads/black-bread/"
+    ],
+    [
+     "Blog post: Bread and Circuses",
+     "/blog/bread-circuses/"
+    ],
+    [
+     "Blog post: The Great Icelandic Baking Show",
+     "/blog/icelandic-baking/"
+    ],
+    [
+     "Blog post: The Joy of (Baking) Soda",
+     "/blog/joy-baking-soda/"
+    ],
+    [
+     "Blog post: The Greatest Thing Since Sliced Bread",
+     "/blog/sliced-bread/"
+    ]
+   ]
+  },
+  "yeast": {
+   "status": 200,
+   "body": "Search results You searched for “yeast” Blog post: Tracking Wild Yeast",
+   "results": [
+    [
+     "Blog post: Tracking Wild Yeast",
+     "/blog/wild-yeast/"
+    ]
+   ]
+  },
+  "reykjavik": {
+   "status": 200,
+   "body": "Search results You searched for “reykjavik” Location: Reykjavik",
+   "results": [
+    [
+     "Location: Reykjavik",
+     "/locations/reykjavik/"
+    ]
+   ]
+  },
+  "chocolate": {
+   "status": 200,
+   "body": "Search results You searched for “chocolate” Location: Hof Location: Reykjavik Location: Vik Location: Selfoss Location: Höfn Location: Akranes Blog post: Desserts with Benefits",
+   "results": [
+    [
+     "Location: Hof",
+     "/locations/new-york/"
+    ],
+    [
+     "Location: Reykjavik",
+     "/locations/reykjavik/"
+    ],
+    [
+     "Location: Vik",
+     "/locations/london/"
+    ],
+    [
+     "Location: Selfoss",
+     "/locations/wellington/"
+    ],
+    [
+     "Location: Höfn",
+     "/locations/hofn/"
+    ],
+    [
+     "Location: Akranes",
+     "/locations/akranes/"
+    ],
+    [
+     "Blog post: Desserts with Benefits",
+     "/blog/desserts-benefits/"
+    ]
+   ]
+  },
+  "london": {
+   "status": 200,
+   "body": "Search results No results found",
+   "results": []
+  },
+  "circus": {
+   "status": 200,
+   "body": "Search results No results found",
+   "results": []
+  },
+  "iceland": {
+   "status": 200,
+   "body": "Search results You searched for “iceland” Location: Hof Location: Reykjavik Location: Vik Location: Selfoss Location: Höfn Location: Akranes Blog post: The Great Icelandic Baking Show",
+   "results": [
+    [
+     "Location: Hof",
+     "/locations/new-york/"
+    ],
+    [
+     "Location: Reykjavik",
+     "/locations/reykjavik/"
+    ],
+    [
+     "Location: Vik",
+     "/locations/london/"
+    ],
+    [
+     "Location: Selfoss",
+     "/locations/wellington/"
+    ],
+    [
+     "Location: Höfn",
+     "/locations/hofn/"
+    ],
+    [
+     "Location: Akranes",
+     "/locations/akranes/"
+    ],
+    [
+     "Blog post: The Great Icelandic Baking Show",
+     "/blog/icelandic-baking/"
+    ]
+   ]
+  },
+  "baking": {
+   "status": 200,
+   "body": "Search results You searched for “baking” Bread Bammy Blog post: Tracking Wild Yeast Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda",
+   "results": [
+    [
+     "Bread Bammy",
+     "/breads/bammy/"
+    ],
+    [
+     "Blog post: Tracking Wild Yeast",
+     "/blog/wild-yeast/"
+    ],
+    [
+     "Blog post: Bread and Circuses",
+     "/blog/bread-circuses/"
+    ],
+    [
+     "Blog post: The Great Icelandic Baking Show",
+     "/blog/icelandic-baking/"
+    ],
+    [
+     "Blog post: The Joy of (Baking) Soda",
+     "/blog/joy-baking-soda/"
+    ]
+   ]
+  }
+ },
+ "L41": {
+  "status": 200,
+  "body": "Search results You searched for “bread” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
+  "results": [
+   [
+    "Bread Bagel",
+    "/breads/bagel/"
+   ],
+   [
+    "Bread Black bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Blog post: Bread and Circuses",
+    "/blog/bread-circuses/"
+   ],
+   [
+    "Blog post: The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/"
+   ],
+   [
+    "Blog post: The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/"
+   ],
+   [
+    "Blog post: The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/"
+   ]
+  ]
+ },
+ "L42": {
+  "status": 200,
+  "body": "Search results You searched for “yeast” Blog post: Tracking Wild Yeast",
+  "results": [
+   [
+    "Blog post: Tracking Wild Yeast",
+    "/blog/wild-yeast/"
+   ]
+  ]
+ },
+ "L43": {
+  "status": 200,
+  "body": "Search results You searched for “reykjavik” Location: Reykjavik",
+  "results": [
+   [
+    "Location: Reykjavik",
+    "/locations/reykjavik/"
+   ]
+  ]
+ },
+ "L44": {
+  "status": 200,
+  "body": "Search results No results found",
+  "results": []
+ },
+ "L45": {
+  "status": 200,
+  "body": "Search results You didn’t search for anything!",
+  "results": []
+ }
+}
