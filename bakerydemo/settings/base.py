@@ -10,6 +10,7 @@ For the full list of settings and their values, see
 https://docs.djangoproject.com/en/3.2/ref/settings/
 """
 
+import importlib.util
 import os
 
 # Build paths inside the project like this: os.path.join(PROJECT_DIR, ...)
@@ -54,15 +55,14 @@ INSTALLED_APPS = [
     'wagtail.admin',
     'wagtail.api.v2',
     'wagtail.locales',
-    'wagtail.contrib.modeladmin',
+    'wagtail_modeladmin',
     'wagtail.contrib.routable_page',
     'wagtail.contrib.simple_translation',
-    'wagtail.core',
+    'wagtail',
 
     'rest_framework',
     'modelcluster',
     'taggit',
-    'wagtailfontawesome',
     'debug_toolbar',
 
     'django.contrib.admin',
@@ -149,8 +149,6 @@ TIME_ZONE = 'UTC'
 
 USE_I18N = True
 
-USE_L10N = True
-
 USE_TZ = True
 
 
@@ -165,6 +163,11 @@ STATICFILES_FINDERS = [
 STATICFILES_DIRS = [
     os.path.join(PROJECT_DIR, 'static'),
 ]
+
+# wagtailfontawesome 패키지는 앱으로 켜지 못하고(Wagtail 8과 맞지 않음) 아이콘 CSS · 글꼴 파일만 쓴다.
+_fontawesome = importlib.util.find_spec('wagtailfontawesome')
+if _fontawesome is not None and _fontawesome.origin:
+    STATICFILES_DIRS.append(os.path.join(os.path.dirname(_fontawesome.origin), 'static'))
 
 STATIC_ROOT = os.path.join(PROJECT_DIR, 'collect_static')
 STATIC_URL = '/static/'

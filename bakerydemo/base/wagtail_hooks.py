@@ -1,4 +1,8 @@
-from wagtail.contrib.modeladmin.options import (
+from django.templatetags.static import static
+from django.utils.html import format_html
+
+from wagtail import hooks
+from wagtail_modeladmin.options import (
     ModelAdmin, ModelAdminGroup, modeladmin_register)
 
 from bakerydemo.breads.models import Country, BreadIngredient, BreadType
@@ -70,3 +74,10 @@ class BakeryModelAdminGroup(ModelAdminGroup):
 # you only need to register the ModelAdminGroup class with Wagtail:
 modeladmin_register(BreadModelAdminGroup)
 modeladmin_register(BakeryModelAdminGroup)
+
+
+@hooks.register('insert_global_admin_css')
+def import_wagtailfontawesome_stylesheet():
+    """관리자 메뉴 아이콘(fa-suitcase 등)용. wagtailfontawesome 패키지의 훅이 하던 일."""
+    return format_html('<link rel="stylesheet" href="{}">',
+                       static('wagtailfontawesome/css/wagtailfontawesome.css'))

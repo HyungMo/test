@@ -6,11 +6,12 @@
 - 근거와 할 일은 `notes/gap.md`(차이 분석)와 `notes/problems.md`(풀 문제)에 있다. 문제 목록에 없는 것은 고치지 않는다.
 
 ## 실행 명령 (이 폴더 `modernize\bakerydemo`에서, PowerShell)
-- 앱 Python: `.\.venv\Scripts\python.exe` (시스템 `python`을 쓰지 않는다)
-- 서버: `.\.venv\Scripts\python.exe manage.py runserver 8040` (기본 설정은 `bakerydemo.settings.dev`)
-- 점검: `.\.venv\Scripts\python.exe manage.py check`
+- 앱 Python(올린 판 · Python 3.12 · Wagtail 8.1): `.\.venv312\Scripts\python.exe` (시스템 `python`을 쓰지 않는다)
+- 원본 판(기준점 · Python 3.10 · Wagtail 2.16): `.\.venv\Scripts\python.exe` — 고치거나 지우지 않는다
+- 서버: `.\.venv312\Scripts\python.exe manage.py runserver 8040` (기본 설정은 `bakerydemo.settings.dev`)
+- 점검: `.\.venv312\Scripts\python.exe manage.py check`
 - 설치된 판 보기: `py -3.12 ..\setup\kituv.py pip list -p .venv`
-- 테스트: 아직 없다. 만들어지면 명령을 여기에 적는다.
+- 테스트: `.\.venv312\Scripts\python.exe manage.py test tests` (46개, 기준점 `baseline-tests`). 원본 판에서는 `.\.venv\Scripts\python.exe`로 같은 명령.
 - 내가 켠 서버나 프로세스만, 그 프로세스 번호로 끈다.
 
 ## 폴더 규칙 (Claude가 해도 되는 일)
