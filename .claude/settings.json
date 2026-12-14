@@ -1,0 +1,69 @@
+{
+  "language": "korean",
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "Bash(git status*)",
+      "PowerShell(git status*)",
+      "Bash(git diff*)",
+      "PowerShell(git diff*)",
+      "Bash(git log*)",
+      "PowerShell(git log*)",
+      "Bash(git show*)",
+      "PowerShell(git show*)",
+      "Bash(git ls-files*)",
+      "PowerShell(git ls-files*)",
+      "Bash(git grep*)",
+      "PowerShell(git grep*)"
+    ],
+    "ask": [
+      "Bash(*pip install*)",
+      "PowerShell(*pip install*)",
+      "Bash(*pip uninstall*)",
+      "PowerShell(*pip uninstall*)",
+      "Bash(*pip sync*)",
+      "PowerShell(*pip sync*)",
+      "Bash(*-m venv*)",
+      "PowerShell(*-m venv*)",
+      "Bash(*uv venv*)",
+      "PowerShell(*uv venv*)",
+      "Bash(*kituv.py venv*)",
+      "PowerShell(*kituv.py venv*)",
+      "Bash(*kituv.py sync*)",
+      "PowerShell(*kituv.py sync*)",
+      "Bash(*kituv.py add*)",
+      "PowerShell(*kituv.py add*)",
+      "Bash(*kituv.py remove*)",
+      "PowerShell(*kituv.py remove*)",
+      "Bash(*kituv.py python*)",
+      "PowerShell(*kituv.py python*)"
+    ],
+    "deny": [
+      "Bash(git commit*)",
+      "PowerShell(git commit*)",
+      "Bash(git tag*)",
+      "PowerShell(git tag*)",
+      "Bash(git push*)",
+      "PowerShell(git push*)",
+      "Bash(git reset --hard*)",
+      "PowerShell(git reset --hard*)",
+      "Bash(git clean*)",
+      "PowerShell(git clean*)",
+      "Bash(git -C * commit*)",
+      "PowerShell(git -C * commit*)",
+      "Bash(git -C * push*)",
+      "PowerShell(git -C * push*)",
+
+      "Edit(notes/keep.md)",
+      "Edit(bakerydemo/static/**)",
+      "Edit(bakerydemo/base/fixtures/**)",
+      "Edit(bakerydemodb)",
+      "Edit(../setup/**)",
+      "Edit(../.tools/**)",
+      "Edit(../.claude/**)",
+
+      "Bash(*keep.md*)",
+      "PowerShell(*keep.md*)"
+    ]
+  }
+}
